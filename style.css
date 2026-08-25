@@ -613,3 +613,587 @@ h1 span{color:#f5d897;font-style:italic}
     }
 
 }
+/* =========================
+   CONCLUSION PAGE
+========================= */
+
+.conclusion-page {
+    min-height: 100vh;
+    width: 100%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fbf5ec,
+            #f1e2d1
+        );
+
+    overflow-x: hidden;
+}
+
+
+/* MAIN CONCLUSION CONTAINER */
+
+.conclusion-page .chapter-page {
+    width: 100%;
+    max-width: 1100px;
+
+    min-height: 100vh;
+
+    margin: 0 auto;
+
+    padding: 70px 35px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+/* =========================
+   CONCLUSION CONTENT
+========================= */
+
+.conclusion-page .story-content {
+    width: 100%;
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+
+/* SMALL HEADING */
+
+.conclusion-page .story-eyebrow {
+    color: var(--gold);
+
+    font-size: .8rem;
+
+    font-weight: 600;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 20px;
+}
+
+
+/* MAIN HEADING */
+
+.conclusion-page .story-content h2 {
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(
+        2.7rem,
+        6vw,
+        5.5rem
+    );
+
+    line-height: 1.15;
+
+    color: var(--wine);
+
+    margin-bottom: 30px;
+}
+
+
+/* GOLD TEXT */
+
+.conclusion-page .story-content h2 em {
+    color: var(--gold);
+
+    font-style: italic;
+
+    font-weight: 500;
+}
+
+
+/* PARAGRAPHS */
+
+.conclusion-page .story-content p {
+    max-width: 750px;
+
+    margin: 14px auto;
+
+    font-size: 1.05rem;
+
+    line-height: 2;
+
+    color: #5b4a4d;
+}
+
+
+/* =========================
+   FAMILY PHOTO
+========================= */
+
+.conclusion-page .family-photo {
+    width: 100%;
+
+    max-width: 750px;
+
+    margin: 40px auto 25px;
+
+    overflow: hidden;
+
+    border-radius: 16px;
+
+    background: #fff;
+
+    box-shadow:
+        18px 18px 0 rgba(200,155,75,.14),
+        0 20px 45px rgba(77,46,48,.15);
+}
+
+
+.conclusion-page .family-photo img {
+    width: 100%;
+
+    height: auto;
+
+    display: block;
+
+    object-fit: contain;
+}
+
+
+/* =========================
+   FINAL WISH
+========================= */
+
+.conclusion-page .final-wish {
+    font-family: "Playfair Display", serif;
+
+    font-size: 1.7rem !important;
+
+    line-height: 1.6 !important;
+
+    color: var(--wine);
+
+    margin-top: 30px !important;
+
+    max-width: 700px;
+}
+
+
+.conclusion-page .final-wish span {
+    display: block;
+
+    margin-top: 10px;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: .95rem;
+
+    color: var(--dark);
+}
+
+
+/* =========================
+   DIVIDER
+========================= */
+
+.conclusion-page .story-divider {
+    color: var(--gold);
+
+    font-size: 2rem;
+
+    margin: 25px 0;
+}
+
+
+/* =========================
+   ANNIVERSARY MESSAGE BOX
+========================= */
+
+.conclusion-page .family-ending {
+    width: 100%;
+
+    max-width: 850px;
+
+    margin: 65px auto 20px;
+
+    padding: 70px 45px;
+
+    background: var(--wine);
+
+    color: #fff;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    box-shadow:
+        0 20px 50px rgba(111,38,60,.20);
+}
+
+
+.conclusion-page .ending-heart {
+    display: block;
+
+    font-size: 3rem;
+
+    margin-bottom: 20px;
+}
+
+
+.conclusion-page .family-ending h2 {
+    font-family: "Playfair Display", serif;
+
+    font-size: 2.8rem;
+
+    color: #f5d897;
+
+    margin-bottom: 25px;
+}
+
+
+.conclusion-page .family-ending p {
+    max-width: 650px;
+
+    margin: 15px auto;
+
+    color: #fff;
+
+    line-height: 1.9;
+}
+
+
+/* ANNIVERSARY TEXT */
+
+.conclusion-page .anniversary-message {
+    font-family: "Playfair Display", serif;
+
+    font-size: 2rem;
+
+    color: #f5d897;
+
+    margin-top: 35px !important;
+}
+
+
+/* YEARS */
+
+.conclusion-page .years-message {
+    display: inline-block;
+
+    margin-top: 20px !important;
+
+    padding: 10px 22px;
+
+    border: 1px solid rgba(255,255,255,.5);
+
+    border-radius: 30px;
+
+    font-size: .8rem;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================
+   NEXT BUTTON
+========================= */
+
+.conclusion-page .next-btn {
+    margin-top: 45px;
+
+    padding: 14px 32px;
+
+    border: 1.5px solid var(--wine);
+
+    color: var(--wine);
+
+    background: transparent;
+
+    transition: all .3s ease;
+}
+
+
+.conclusion-page .next-btn:hover {
+    background: var(--wine);
+
+    color: #fff;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 850px) {
+
+    .conclusion-page .chapter-page {
+        padding: 55px 25px;
+    }
+
+    .conclusion-page .story-content {
+        max-width: 700px;
+    }
+
+    .conclusion-page .story-content h2 {
+        font-size: clamp(
+            2.5rem,
+            8vw,
+            4rem
+        );
+    }
+
+    .conclusion-page .story-content p {
+        font-size: 1rem;
+
+        line-height: 1.9;
+    }
+
+    .conclusion-page .family-photo {
+        max-width: 650px;
+
+        margin-top: 35px;
+    }
+
+    .conclusion-page .family-ending {
+        padding: 60px 35px;
+
+        margin-top: 55px;
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .conclusion-page .chapter-page {
+        width: 100%;
+
+        min-height: 100vh;
+
+        padding: 45px 15px;
+    }
+
+
+    /* EYEBROW */
+
+    .conclusion-page .story-eyebrow {
+        font-size: .68rem;
+
+        letter-spacing: 3px;
+
+        line-height: 1.6;
+
+        margin-bottom: 15px;
+    }
+
+
+    /* HEADING */
+
+    .conclusion-page .story-content h2 {
+        font-size: 2.5rem;
+
+        line-height: 1.15;
+
+        margin-bottom: 22px;
+    }
+
+
+    /* PARAGRAPH */
+
+    .conclusion-page .story-content p {
+        width: 100%;
+
+        max-width: 100%;
+
+        font-size: .92rem;
+
+        line-height: 1.8;
+
+        padding: 0 3px;
+    }
+
+
+    /* DIVIDER */
+
+    .conclusion-page .story-divider {
+        font-size: 1.7rem;
+
+        margin: 20px 0;
+    }
+
+
+    /* FAMILY PHOTO */
+
+    .conclusion-page .family-photo {
+        width: 100%;
+
+        max-width: 100%;
+
+        margin: 30px auto 20px;
+
+        border-radius: 12px;
+    }
+
+
+    .conclusion-page .family-photo img {
+        width: 100%;
+
+        height: auto;
+
+        object-fit: contain;
+    }
+
+
+    /* FINAL WISH */
+
+    .conclusion-page .final-wish {
+        font-size: 1.35rem !important;
+
+        line-height: 1.5 !important;
+
+        margin-top: 20px !important;
+    }
+
+
+    .conclusion-page .final-wish span {
+        font-size: .85rem;
+
+        line-height: 1.6;
+    }
+
+
+    /* FAMILY ENDING */
+
+    .conclusion-page .family-ending {
+        width: 100%;
+
+        margin-top: 45px;
+
+        padding: 50px 18px;
+
+        border-radius: 14px;
+    }
+
+
+    .conclusion-page .ending-heart {
+        font-size: 2.5rem;
+
+        margin-bottom: 15px;
+    }
+
+
+    .conclusion-page .family-ending h2 {
+        font-size: 2rem;
+
+        line-height: 1.25;
+
+        margin-bottom: 20px;
+    }
+
+
+    .conclusion-page .family-ending p {
+        font-size: .9rem;
+
+        line-height: 1.8;
+
+        padding: 0 3px;
+    }
+
+
+    /* ANNIVERSARY MESSAGE */
+
+    .conclusion-page .anniversary-message {
+        font-size: 1.55rem;
+
+        line-height: 1.5;
+
+        margin-top: 28px !important;
+    }
+
+
+    /* YEARS */
+
+    .conclusion-page .years-message {
+        max-width: 100%;
+
+        font-size: .7rem;
+
+        line-height: 1.6;
+
+        letter-spacing: 1.5px;
+
+        padding: 9px 15px;
+    }
+
+
+    /* BUTTON */
+
+    .conclusion-page .next-btn {
+        margin-top: 35px;
+
+        padding: 12px 24px;
+
+        font-size: .78rem;
+    }
+
+}
+
+
+/* =========================
+   VERY SMALL PHONES
+========================= */
+
+@media (max-width: 380px) {
+
+    .conclusion-page .chapter-page {
+        padding: 35px 12px;
+    }
+
+
+    .conclusion-page .story-content h2 {
+        font-size: 2.2rem;
+    }
+
+
+    .conclusion-page .story-content p {
+        font-size: .88rem;
+
+        line-height: 1.75;
+    }
+
+
+    .conclusion-page .family-ending {
+        padding: 45px 15px;
+    }
+
+
+    .conclusion-page .family-ending h2 {
+        font-size: 1.8rem;
+    }
+
+
+    .conclusion-page .anniversary-message {
+        font-size: 1.4rem;
+    }
+
+
+    .conclusion-page .final-wish {
+        font-size: 1.2rem !important;
+    }
+
+
+    .conclusion-page .next-btn {
+        padding: 11px 20px;
+
+        font-size: .72rem;
+    }
+
+}

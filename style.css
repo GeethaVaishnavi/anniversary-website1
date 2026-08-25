@@ -1,54 +1,570 @@
 @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap");
 
-:root{
-  --wine:#6f263c; --gold:#c89b4b; --cream:#fbf5ec; --dark:#2d2425;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"Poppins",sans-serif;color:var(--dark)}
-.hero{
-  min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;
-  color:#fff;background:linear-gradient(rgba(45,20,28,.48),rgba(45,20,28,.8)),
-  url("images/wedding.jpg") center/cover no-repeat;
-}
-.hero-content{max-width:900px;padding:30px}
-.eyebrow{color:#f8db9a;font-size:.75rem;letter-spacing:4px;font-weight:600;margin-bottom:20px}
-h1{font-family:"Playfair Display",serif;font-size:clamp(3.4rem,9vw,7rem);line-height:1.1}
-h1 span{color:#f5d897;font-style:italic}
-.subtitle{max-width:650px;margin:28px auto;line-height:1.8}
-.date-badge{display:inline-block;padding:11px 25px;border:1px solid rgba(255,255,255,.6);border-radius:30px;margin-bottom:25px}
-.btn,.next-btn{
-  display:inline-block;text-decoration:none;border-radius:50px;font-weight:600;transition:.3s
-}
-.btn{padding:14px 32px;background:#fff;color:var(--wine)}
-.btn:hover{transform:translateY(-4px)}
-.chapter-body{min-height:100vh;background:linear-gradient(135deg,#fbf5ec,#f1e2d1)}
-.chapter-page{min-height:100vh;max-width:1200px;margin:auto;padding:50px 40px;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.chapter-number{color:var(--gold);font-size:.8rem;font-weight:600;letter-spacing:5px;margin-bottom:45px}
-.chapter-content{width:100%;display:flex;align-items:center;justify-content:center;gap:85px}
-.reverse-layout{flex-direction:row-reverse}
-.chapter-image{width:430px;height:520px;overflow:hidden;border-radius:12px;background:#fff;
- box-shadow:20px 20px 0 rgba(200,155,75,.16),0 20px 50px rgba(77,46,48,.15)}
-.chapter-image img{width:100%;height:100%;object-fit:cover;display:block}
-.chapter-details{display:flex;align-items:center}
-.date-display{display:flex;align-items:center;gap:15px;background:var(--wine);color:#fff;padding:20px 35px;border-radius:50px;font-size:1.05rem;font-weight:500;letter-spacing:1px;white-space:nowrap;box-shadow:0 15px 35px rgba(111,38,60,.25)}
-.emoji{font-size:1.5rem}
-.next-btn{margin-top:70px;padding:14px 35px;border:1.5px solid var(--wine);color:var(--wine)}
-.next-btn:hover{background:var(--wine);color:#fff;transform:translateY(-4px)}
-@media(max-width:850px){
- .chapter-page{padding:45px 20px}
- .chapter-content,.reverse-layout{flex-direction:column;gap:35px}
- .chapter-image{width:100%;max-width:450px;height:500px}
- .chapter-details{justify-content:center}
-}
-@media(max-width:500px){
- .chapter-image{height:430px}
- .date-display{font-size:.85rem;padding:16px 20px;white-space:normal;text-align:center}
- .chapter-number{letter-spacing:3px;margin-bottom:30px}
+:root {
+    --wine: #6f263c;
+    --gold: #c89b4b;
+    --cream: #fbf5ec;
+    --dark: #2d2425;
 }
 
-/* Chapter 6 and Anniversary ending */
-.story-page .story-content,.conclusion-page .story-content{max-width:820px;text-align:center}.story-eyebrow{color:var(--gold);letter-spacing:4px;font-size:.78rem;font-weight:600;margin-bottom:18px}.story-content h2,.anniversary-title{font-family:"Playfair Display",serif;font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.15;color:var(--wine);margin-bottom:25px}.story-content h2 em,.anniversary-title em{color:var(--gold);font-weight:500}.story-content>p:not(.story-eyebrow):not(.story-quote):not(.final-wish){font-size:1.08rem;line-height:2;margin:12px auto;max-width:760px}.story-divider{font-size:2rem;color:var(--gold);margin:25px 0}.story-quote{font-family:"Playfair Display",serif;font-size:1.35rem;line-height:1.7;color:var(--wine);font-style:italic;max-width:700px;margin:0 auto}.anniversary-page{min-height:100vh;max-width:1200px;margin:auto;padding:55px 40px;text-align:center;display:flex;flex-direction:column;align-items:center}.anniversary-intro{max-width:720px;line-height:1.9;font-size:1.05rem;margin:0 auto 40px}.anniversary-gallery{display:grid;grid-template-columns:1fr 1fr;gap:28px;width:100%;max-width:900px}.anniversary-photo{height:540px;overflow:hidden;border-radius:14px;background:#fff;box-shadow:18px 18px 0 rgba(200,155,75,.14),0 20px 45px rgba(77,46,48,.12)}.anniversary-photo img{width:100%;height:100%;object-fit:cover;display:block}.anniversary-copy{max-width:820px;margin:48px auto 0;line-height:2;font-size:1.05rem}.anniversary-copy p{margin-bottom:16px}.family-placeholder{width:min(520px,100%);height:330px;margin:35px auto 10px;border:2px dashed rgba(111,38,60,.35);border-radius:14px;background:rgba(255,255,255,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--wine)}.family-placeholder span{font-family:"Playfair Display",serif;font-size:1.5rem;letter-spacing:2px}.family-placeholder small{color:#806f70}.final-wish{font-family:"Playfair Display",serif;font-size:1.65rem!important;color:var(--wine);line-height:1.6!important;margin-top:22px!important}.final-wish span{font-size:1rem;color:var(--dark)}
-@media(max-width:700px){.anniversary-page{padding:45px 20px}.anniversary-gallery{grid-template-columns:1fr}.anniversary-photo{height:500px}.family-placeholder{height:260px}}
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    font-family: "Poppins", sans-serif;
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    color: #fff;
+
+    background:
+        linear-gradient(
+            rgba(45, 20, 28, .48),
+            rgba(45, 20, 28, .8)
+        ),
+        url("images/wedding.jpg")
+        center / cover no-repeat;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 900px;
+    padding: 30px 20px;
+}
+
+.eyebrow {
+    color: #f8db9a;
+
+    font-size: .75rem;
+
+    letter-spacing: 4px;
+
+    font-weight: 600;
+
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(3.4rem, 9vw, 7rem);
+
+    line-height: 1.1;
+}
+
+h1 span {
+    color: #f5d897;
+
+    font-style: italic;
+}
+
+.subtitle {
+    max-width: 650px;
+
+    margin: 28px auto;
+
+    line-height: 1.8;
+}
+
+.date-badge {
+    display: inline-block;
+
+    padding: 11px 25px;
+
+    border: 1px solid rgba(255,255,255,.6);
+
+    border-radius: 30px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn,
+.next-btn {
+    display: inline-block;
+
+    text-decoration: none;
+
+    border-radius: 50px;
+
+    font-weight: 600;
+
+    transition: .3s;
+}
+
+.btn {
+    padding: 14px 32px;
+
+    background: #fff;
+
+    color: var(--wine);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+.next-btn {
+    margin-top: 70px;
+
+    padding: 14px 35px;
+
+    border: 1.5px solid var(--wine);
+
+    color: var(--wine);
+}
+
+.next-btn:hover {
+    background: var(--wine);
+
+    color: #fff;
+
+    transform: translateY(-4px);
+}
+
+
+/* =========================
+   CHAPTER PAGE
+========================= */
+
+.chapter-body {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fbf5ec,
+            #f1e2d1
+        );
+}
+
+.chapter-page {
+    width: 100%;
+
+    min-height: 100vh;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 50px 40px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.chapter-number {
+    color: var(--gold);
+
+    font-size: .8rem;
+
+    font-weight: 600;
+
+    letter-spacing: 5px;
+
+    margin-bottom: 45px;
+
+    text-align: center;
+}
+
+
+/* =========================
+   CHAPTER CONTENT
+========================= */
+
+.chapter-content {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 85px;
+}
+
+.reverse-layout {
+    flex-direction: row-reverse;
+}
+
+
+/* =========================
+   CHAPTER IMAGE
+========================= */
+
+.chapter-image {
+    width: 430px;
+
+    height: 520px;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    background: #fff;
+
+    flex-shrink: 0;
+
+    box-shadow:
+        20px 20px 0 rgba(200,155,75,.16),
+        0 20px 50px rgba(77,46,48,.15);
+}
+
+.chapter-image img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* =========================
+   CHAPTER DETAILS
+========================= */
+
+.chapter-details {
+    display: flex;
+
+    align-items: center;
+}
+
+.date-display {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    background: var(--wine);
+
+    color: #fff;
+
+    padding: 20px 35px;
+
+    border-radius: 50px;
+
+    font-size: 1.05rem;
+
+    font-weight: 500;
+
+    letter-spacing: 1px;
+
+    white-space: nowrap;
+
+    box-shadow:
+        0 15px 35px rgba(111,38,60,.25);
+}
+
+.emoji {
+    font-size: 1.5rem;
+}
+
+
+/* =========================
+   STORY CONTENT
+========================= */
+
+.story-page .story-content,
+.conclusion-page .story-content {
+    width: 100%;
+
+    max-width: 820px;
+
+    text-align: center;
+}
+
+.story-eyebrow {
+    color: var(--gold);
+
+    letter-spacing: 4px;
+
+    font-size: .78rem;
+
+    font-weight: 600;
+
+    margin-bottom: 18px;
+}
+
+.story-content h2,
+.anniversary-title {
+    font-family: "Playfair Display", serif;
+
+    font-size: clamp(2.7rem, 6vw, 5.2rem);
+
+    line-height: 1.15;
+
+    color: var(--wine);
+
+    margin-bottom: 25px;
+}
+
+.story-content h2 em,
+.anniversary-title em {
+    color: var(--gold);
+
+    font-weight: 500;
+}
+
+.story-content > p:not(.story-eyebrow):not(.story-quote):not(.final-wish) {
+    font-size: 1.08rem;
+
+    line-height: 2;
+
+    margin: 12px auto;
+
+    max-width: 760px;
+}
+
+.story-divider {
+    font-size: 2rem;
+
+    color: var(--gold);
+
+    margin: 25px 0;
+}
+
+.story-quote {
+    font-family: "Playfair Display", serif;
+
+    font-size: 1.35rem;
+
+    line-height: 1.7;
+
+    color: var(--wine);
+
+    font-style: italic;
+
+    max-width: 700px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================
+   FAMILY PHOTO
+========================= */
+
+.family-photo {
+    width: 100%;
+
+    max-width: 700px;
+
+    margin: 35px auto 20px;
+
+    overflow: hidden;
+
+    border-radius: 14px;
+
+    background: #fff;
+
+    box-shadow:
+        18px 18px 0 rgba(200,155,75,.14),
+        0 20px 45px rgba(77,46,48,.12);
+}
+
+.family-photo img {
+    width: 100%;
+
+    max-width: 100%;
+
+    height: auto;
+
+    display: block;
+
+    object-fit: contain;
+}
+
+
+/* =========================
+   FINAL WISH
+========================= */
+
+.final-wish {
+    font-family: "Playfair Display", serif;
+
+    font-size: 1.65rem !important;
+
+    color: var(--wine);
+
+    line-height: 1.6 !important;
+
+    margin-top: 22px !important;
+}
+
+.final-wish span {
+    font-size: 1rem;
+
+    color: var(--dark);
+}
+
+
+/* =========================
+   ANNIVERSARY PAGE
+========================= */
+
+.anniversary-page {
+    min-height: 100vh;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 55px 40px;
+
+    text-align: center;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+}
+
+.anniversary-intro {
+    max-width: 720px;
+
+    line-height: 1.9;
+
+    font-size: 1.05rem;
+
+    margin: 0 auto 40px;
+}
+
+.anniversary-gallery {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 28px;
+
+    width: 100%;
+
+    max-width: 900px;
+}
+
+.anniversary-photo {
+    height: 540px;
+
+    overflow: hidden;
+
+    border-radius: 14px;
+
+    background: #fff;
+
+    box-shadow:
+        18px 18px 0 rgba(200,155,75,.14),
+        0 20px 45px rgba(77,46,48,.12);
+}
+
+.anniversary-photo img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.anniversary-copy {
+    max-width: 820px;
+
+    margin: 48px auto 0;
+
+    line-height: 2;
+
+    font-size: 1.05rem;
+}
+
+.anniversary-copy p {
+    margin-bottom: 16px;
+}
+
+
+/* =========================
+   FAMILY PLACEHOLDER
+========================= */
+
+.family-placeholder {
+    width: min(520px, 100%);
+
+    height: 330px;
+
+    margin: 35px auto 10px;
+
+    border: 2px dashed rgba(111,38,60,.35);
+
+    border-radius: 14px;
+
+    background: rgba(255,255,255,.5);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    color: var(--wine);
+}
+
+.family-placeholder span {
+    font-family: "Playfair Display", serif;
+
+    font-size: 1.5rem;
+
+    letter-spacing: 2px;
+}
+
+.family-placeholder small {
+    color: #806f70;
+}
+
+
 /* =========================
    SECOND BORN STORY
 ========================= */
@@ -57,15 +573,9 @@ h1 span{color:#f5d897;font-style:italic}
     max-width: 430px;
 }
 
-
-/* DATE */
-
 .secondborn-story .date-display {
     margin-bottom: 35px;
 }
-
-
-/* HEADING */
 
 .secondborn-story h2 {
     font-family: "Playfair Display", serif;
@@ -79,11 +589,8 @@ h1 span{color:#f5d897;font-style:italic}
     margin-bottom: 25px;
 }
 
-
-/* STORY */
-
 .secondborn-story p {
-    font-size: 0.95rem;
+    font-size: .95rem;
 
     line-height: 1.9;
 
@@ -91,9 +598,6 @@ h1 span{color:#f5d897;font-style:italic}
 
     color: #5b4a4d;
 }
-
-
-/* QUOTE */
 
 .secondborn-story .secondborn-quote {
     font-family: "Playfair Display", serif;
@@ -113,133 +617,16 @@ h1 span{color:#f5d897;font-style:italic}
 
 
 /* =========================
-   FINAL FAMILY MESSAGE
-========================= */
-
-.family-ending {
-    max-width: 850px;
-
-    margin: 100px auto 30px;
-
-    padding: 80px 50px;
-
-    text-align: center;
-
-    background: var(--wine);
-
-    color: white;
-
-    border-radius: 15px;
-
-    box-shadow:
-        0 20px 50px
-        rgba(111, 38, 60, 0.18);
-}
-
-
-.ending-heart {
-    font-size: 3rem;
-
-    display: block;
-
-    margin-bottom: 20px;
-}
-
-
-.family-ending h2 {
-    font-family: "Playfair Display", serif;
-
-    font-size: 2.8rem;
-
-    color: #f5d897;
-
-    margin-bottom: 25px;
-}
-
-
-.family-ending p {
-    max-width: 600px;
-
-    margin: 15px auto;
-
-    line-height: 1.9;
-}
-
-
-.anniversary-message {
-    font-family: "Playfair Display", serif;
-
-    font-size: 2rem;
-
-    color: #f5d897;
-
-    margin-top: 40px !important;
-}
-
-
-.years-message {
-    display: inline-block;
-
-    margin-top: 20px !important;
-
-    padding: 10px 22px;
-
-    border: 1px solid
-        rgba(255,255,255,0.5);
-
-    border-radius: 30px;
-
-    font-size: 0.8rem;
-
-    letter-spacing: 2px;
-}
-
-
-/* =========================
-   MOBILE
-========================= */
-
-@media (max-width: 500px) {
-
-    .secondborn-story h2 {
-        font-size: 2rem;
-    }
-
-
-    .family-ending {
-        margin-top: 70px;
-
-        padding: 60px 20px;
-    }
-
-
-    .family-ending h2 {
-        font-size: 2.2rem;
-    }
-
-
-    .anniversary-message {
-        font-size: 1.7rem;
-    }
-
-}
-/* =========================
-   FIRST BORN STORY SECTION
+   FIRST BORN STORY
 ========================= */
 
 .firstborn-story {
     max-width: 430px;
 }
 
-
-/* BIRTH DATE */
-
 .firstborn-story .date-display {
     margin-bottom: 35px;
 }
-
-
-/* HEADING */
 
 .firstborn-story h2 {
     font-family: "Playfair Display", serif;
@@ -253,11 +640,8 @@ h1 span{color:#f5d897;font-style:italic}
     margin-bottom: 25px;
 }
 
-
-/* STORY */
-
 .firstborn-story p {
-    font-size: 0.95rem;
+    font-size: .95rem;
 
     line-height: 1.9;
 
@@ -265,9 +649,6 @@ h1 span{color:#f5d897;font-style:italic}
 
     color: #5b4a4d;
 }
-
-
-/* QUOTE */
 
 .firstborn-story .firstborn-quote {
     font-family: "Playfair Display", serif;
@@ -284,23 +665,19 @@ h1 span{color:#f5d897;font-style:italic}
 
     margin-top: 28px;
 }
+
+
 /* =========================
-   MOM STORY SECTION
+   MOM STORY
 ========================= */
 
 .mom-story {
     max-width: 430px;
 }
 
-
-/* BIRTHDAY DATE */
-
 .mom-story .date-display {
     margin-bottom: 35px;
 }
-
-
-/* HEADING */
 
 .mom-story h2 {
     font-family: "Playfair Display", serif;
@@ -314,11 +691,8 @@ h1 span{color:#f5d897;font-style:italic}
     margin-bottom: 25px;
 }
 
-
-/* STORY */
-
 .mom-story p {
-    font-size: 0.95rem;
+    font-size: .95rem;
 
     line-height: 1.9;
 
@@ -326,9 +700,6 @@ h1 span{color:#f5d897;font-style:italic}
 
     color: #5b4a4d;
 }
-
-
-/* QUOTE */
 
 .mom-story .mom-quote {
     font-family: "Playfair Display", serif;
@@ -345,30 +716,21 @@ h1 span{color:#f5d897;font-style:italic}
 
     margin-top: 28px;
 }
+
+
 /* =========================
-   DAD STORY SECTION
+   DAD STORY
 ========================= */
 
 .dad-story {
-
     max-width: 430px;
-
 }
-
-
-/* DATE PAINA UNTUNDI */
 
 .dad-story .date-display {
-
     margin-bottom: 35px;
-
 }
 
-
-/* HEADING */
-
 .dad-story h2 {
-
     font-family: "Playfair Display", serif;
 
     font-size: 2.4rem;
@@ -378,29 +740,19 @@ h1 span{color:#f5d897;font-style:italic}
     line-height: 1.3;
 
     margin-bottom: 25px;
-
 }
 
-
-/* PARAGRAPHS */
-
 .dad-story p {
-
-    font-size: 0.95rem;
+    font-size: .95rem;
 
     line-height: 1.9;
 
     margin-bottom: 18px;
 
     color: #5b4a4d;
-
 }
 
-
-/* QUOTE */
-
 .dad-story .dad-quote {
-
     font-family: "Playfair Display", serif;
 
     font-size: 1.2rem;
@@ -414,23 +766,96 @@ h1 span{color:#f5d897;font-style:italic}
     padding-left: 18px;
 
     margin-top: 28px;
-
 }
-@media (max-width: 768px) {
 
-    .chapter-image {
-        width: 100%;
-        max-width: 100%;
-    }
 
+/* =========================
+   FAMILY ENDING
+========================= */
+
+.family-ending {
+    width: 100%;
+
+    max-width: 850px;
+
+    margin: 100px auto 30px;
+
+    padding: 80px 50px;
+
+    text-align: center;
+
+    background: var(--wine);
+
+    color: white;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 20px 50px rgba(111,38,60,.18);
 }
+
+.ending-heart {
+    font-size: 3rem;
+
+    display: block;
+
+    margin-bottom: 20px;
+}
+
+.family-ending h2 {
+    font-family: "Playfair Display", serif;
+
+    font-size: 2.8rem;
+
+    color: #f5d897;
+
+    margin-bottom: 25px;
+}
+
+.family-ending p {
+    max-width: 600px;
+
+    margin: 15px auto;
+
+    line-height: 1.9;
+}
+
+.anniversary-message {
+    font-family: "Playfair Display", serif;
+
+    font-size: 2rem;
+
+    color: #f5d897;
+
+    margin-top: 40px !important;
+}
+
+.years-message {
+    display: inline-block;
+
+    margin-top: 20px !important;
+
+    padding: 10px 22px;
+
+    border: 1px solid rgba(255,255,255,.5);
+
+    border-radius: 30px;
+
+    font-size: .8rem;
+
+    letter-spacing: 2px;
+}
+
+
 /* =========================
    WEDDING PAGE
 ========================= */
 
 .wedding-content {
     width: 100%;
+
     max-width: 1150px;
+
     gap: 60px;
 }
 
@@ -439,17 +864,23 @@ h1 span{color:#f5d897;font-style:italic}
 
 .wedding-image {
     width: 600px;
+
     height: 560px;
+
     flex-shrink: 0;
+
+    overflow: hidden;
+
+    border-radius: 12px;
 }
-
-
-/* IMAGE */
 
 .wedding-image img {
     width: 100%;
+
     height: 100%;
+
     object-fit: cover;
+
     display: block;
 }
 
@@ -460,15 +891,9 @@ h1 span{color:#f5d897;font-style:italic}
     max-width: 430px;
 }
 
-
-/* DATE */
-
 .wedding-story .date-display {
     margin-bottom: 30px;
 }
-
-
-/* HEADING */
 
 .wedding-story h2 {
     font-family: "Playfair Display", serif;
@@ -482,11 +907,8 @@ h1 span{color:#f5d897;font-style:italic}
     margin-bottom: 25px;
 }
 
-
-/* STORY */
-
 .wedding-story p {
-    font-size: 0.95rem;
+    font-size: .95rem;
 
     line-height: 1.9;
 
@@ -494,9 +916,6 @@ h1 span{color:#f5d897;font-style:italic}
 
     color: #5b4a4d;
 }
-
-
-/* QUOTE */
 
 .wedding-story .wedding-quote {
     font-family: "Playfair Display", serif;
@@ -523,14 +942,15 @@ h1 span{color:#f5d897;font-style:italic}
 
     .wedding-content {
         max-width: 1250px;
+
         gap: 70px;
     }
 
     .wedding-image {
         width: 650px;
+
         height: 570px;
     }
-
 }
 
 
@@ -540,19 +960,27 @@ h1 span{color:#f5d897;font-style:italic}
 
 @media (max-width: 1000px) {
 
+    .chapter-page {
+        padding: 45px 25px;
+    }
+
+    .chapter-content {
+        gap: 40px;
+    }
+
     .wedding-content {
         gap: 40px;
     }
 
     .wedding-image {
         width: 55%;
+
         height: 520px;
     }
 
     .wedding-story {
         max-width: 380px;
     }
-
 }
 
 
@@ -562,21 +990,54 @@ h1 span{color:#f5d897;font-style:italic}
 
 @media (max-width: 850px) {
 
+    .chapter-page {
+        width: 100%;
+
+        padding: 40px 20px;
+    }
+
+    .chapter-content,
+    .reverse-layout {
+        flex-direction: column;
+
+        gap: 35px;
+    }
+
+    .chapter-image {
+        width: 100%;
+
+        max-width: 450px;
+
+        height: 500px;
+    }
+
+    .chapter-details {
+        justify-content: center;
+
+        width: 100%;
+    }
+
     .wedding-content {
         width: 100%;
+
         flex-direction: column;
+
         gap: 35px;
     }
 
     .wedding-image {
-        width: 60%;
-        max-width: 60%;
+        width: 100%;
+
+        max-width: 600px;
+
         height: 520px;
     }
 
     .wedding-story {
         width: 100%;
+
         max-width: 500px;
+
         text-align: center;
     }
 
@@ -588,6 +1049,21 @@ h1 span{color:#f5d897;font-style:italic}
         text-align: left;
     }
 
+    .anniversary-page {
+        padding: 45px 20px;
+    }
+
+    .anniversary-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .anniversary-photo {
+        height: 500px;
+    }
+
+    .family-placeholder {
+        height: 260px;
+    }
 }
 
 
@@ -595,11 +1071,100 @@ h1 span{color:#f5d897;font-style:italic}
    SMALL MOBILE
 ========================= */
 
-@media (max-width: 500px) {
+@media (max-width: 600px) {
+
+    .chapter-page {
+        padding: 35px 15px;
+    }
+
+    .chapter-number {
+        letter-spacing: 3px;
+
+        margin-bottom: 30px;
+
+        font-size: .7rem;
+    }
+
+
+    /* STORY */
+
+    .story-page .story-content,
+    .conclusion-page .story-content {
+        width: 100%;
+
+        max-width: 100%;
+    }
+
+    .story-content h2,
+    .anniversary-title {
+        font-size: 2.7rem;
+
+        line-height: 1.15;
+    }
+
+    .story-content > p:not(.story-eyebrow):not(.story-quote):not(.final-wish) {
+        font-size: .95rem;
+
+        line-height: 1.8;
+    }
+
+
+    /* FAMILY PHOTO */
+
+    .family-photo {
+        width: 100%;
+
+        max-width: 100%;
+
+        margin: 30px auto 20px;
+
+        border-radius: 10px;
+    }
+
+    .family-photo img {
+        width: 100%;
+
+        max-width: 100%;
+
+        height: auto;
+
+        object-fit: contain;
+    }
+
+
+    /* CHAPTER IMAGE */
+
+    .chapter-image {
+        width: 100%;
+
+        max-width: 100%;
+
+        height: 430px;
+    }
+
+
+    /* DATE */
+
+    .date-display {
+        font-size: .85rem;
+
+        padding: 16px 20px;
+
+        white-space: normal;
+
+        text-align: center;
+
+        justify-content: center;
+    }
+
+
+    /* WEDDING */
 
     .wedding-image {
-        width: 80%;
-        max-width: 500%;
+        width: 100%;
+
+        max-width: 100%;
+
         height: 430px;
     }
 
@@ -608,8 +1173,133 @@ h1 span{color:#f5d897;font-style:italic}
     }
 
     .wedding-story p {
-        font-size: 0.9rem;
+        font-size: .9rem;
+
         line-height: 1.8;
     }
 
+
+    /* ANNIVERSARY */
+
+    .anniversary-page {
+        padding: 40px 15px;
+    }
+
+    .anniversary-photo {
+        height: 430px;
+    }
+
+
+    /* SECOND BORN */
+
+    .secondborn-story h2 {
+        font-size: 2rem;
+    }
+
+
+    /* FIRST BORN */
+
+    .firstborn-story h2 {
+        font-size: 2rem;
+    }
+
+
+    /* MOM */
+
+    .mom-story h2 {
+        font-size: 2rem;
+    }
+
+
+    /* DAD */
+
+    .dad-story h2 {
+        font-size: 2rem;
+    }
+
+
+    /* FAMILY ENDING */
+
+    .family-ending {
+        width: 100%;
+
+        margin-top: 70px;
+
+        padding: 60px 20px;
+    }
+
+    .family-ending h2 {
+        font-size: 2.2rem;
+    }
+
+    .anniversary-message {
+        font-size: 1.7rem;
+    }
+
+
+    /* FINAL WISH */
+
+    .final-wish {
+        font-size: 1.35rem !important;
+
+        line-height: 1.5 !important;
+    }
+
+    .final-wish span {
+        font-size: .9rem;
+    }
+
+
+    /* BUTTON */
+
+    .next-btn {
+        margin-top: 45px;
+
+        padding: 12px 25px;
+
+        font-size: .8rem;
+
+        text-align: center;
+    }
+}
+
+
+/* =========================
+   VERY SMALL PHONES
+========================= */
+
+@media (max-width: 380px) {
+
+    .chapter-page {
+        padding: 30px 12px;
+    }
+
+    .story-content h2,
+    .anniversary-title {
+        font-size: 2.3rem;
+    }
+
+    .chapter-image {
+        height: 380px;
+    }
+
+    .wedding-image {
+        height: 380px;
+    }
+
+    .anniversary-photo {
+        height: 380px;
+    }
+
+    .family-ending {
+        padding: 50px 15px;
+    }
+
+    .family-ending h2 {
+        font-size: 1.9rem;
+    }
+
+    .anniversary-message {
+        font-size: 1.5rem;
+    }
 }
